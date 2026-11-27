@@ -7,7 +7,7 @@ const products = [
         category: "electronics",
         showOnHome: true,
         price: 1499,
-        image: "https://placehold.co/300x200?text=Headphones"
+        image: "images/headphones.jpg"
     },
     {
         id: 2,
@@ -15,7 +15,7 @@ const products = [
         category: "electronics",
         showOnHome: true,
         price: 1999,
-        image: "https://placehold.co/300x200?text=Smart+Watch"
+        image: "images/smartwatch.jpg"
     },
     {
         id: 3,
@@ -23,7 +23,7 @@ const products = [
         category: "fashion",
         showOnHome: true,
         price: 2499,
-        image: "https://placehold.co/300x200?text=Shoes"
+        image: "images/running-shoes.jpg"
     },
     {
         id: 4,
@@ -31,7 +31,7 @@ const products = [
         category: "fashion",
         showOnHome: true,
         price: 999,
-        image: "https://placehold.co/300x200?text=Backpack"
+        image: "images/backpack.jpg"
     },
     {
         id: 5,
@@ -39,7 +39,7 @@ const products = [
         category: "electronics",
         showOnHome: true,
         price: 1299,
-        image: "https://placehold.co/300x200?text=Speaker"
+        image: "images/speaker.jpg"
     },
     {
         id: 6,
@@ -47,7 +47,7 @@ const products = [
         category: "electronics",
         showOnHome: true,
         price: 799,
-        image: "https://placehold.co/300x200?text=Mouse"
+        image: "images/mouse.jpg"
     },
     {
         id: 7,
@@ -55,7 +55,7 @@ const products = [
         category: "fashion",
         showOnHome: false,
         price: 1899,
-        image: "https://placehold.co/300x200?text=Sports+Shoes"
+        image: "images/sports-shoes.jpg"
     },
     {
         id: 8,
@@ -63,7 +63,7 @@ const products = [
         category: "fashion",
         showOnHome: false,
         price: 1599,
-        image: "https://placehold.co/300x200?text=Casual+Shoes"
+        image: "images/casual-shoes.jpg"
     },
     {
         id: 9,
@@ -71,7 +71,7 @@ const products = [
         category: "electronics",
         showOnHome: false,
         price: 12999,
-        image: "https://placehold.co/300x200?text=Smartphone"
+        image: "images/smartphone.jpg"
     },
     {
         id: 10,
@@ -79,7 +79,7 @@ const products = [
         category: "electronics",
         showOnHome: false,
         price: 45999,
-        image: "https://placehold.co/300x200?text=Laptop"
+        image: "images/laptop.jpg"
     },
     {
         id: 11,
@@ -87,7 +87,7 @@ const products = [
         category: "fashion",
         showOnHome: false,
         price: 599,
-        image: "https://placehold.co/300x200?text=T-Shirt"
+        image: "images/tshirt.jpg"
     },
     {
         id: 12,
@@ -95,7 +95,7 @@ const products = [
         category: "fashion",
         showOnHome: false,
         price: 1199,
-        image: "https://placehold.co/300x200?text=Jeans"
+        image: "images/jeans.jpg"
     },
     {
         id: 13,
@@ -103,7 +103,7 @@ const products = [
         category: "electronics",
         showOnHome: false,
         price: 999,
-        image: "https://placehold.co/300x200?text=Earbuds"
+        image: "images/earbuds.jpg"
     },
     {
         id: 14,
@@ -111,7 +111,7 @@ const products = [
         category: "fashion",
         showOnHome: false,
         price: 2199,
-        image: "https://placehold.co/300x200?text=Formal+Shoes"
+        image: "images/formal-shoes.jpg"
     },
     {
         id: 15,
@@ -119,7 +119,7 @@ const products = [
         category: "electronics",
         showOnHome: false,
         price: 899,
-        image: "https://placehold.co/300x200?text=Power+Bank"
+        image: "images/powerbank.jpg"
     }
 ];
 
