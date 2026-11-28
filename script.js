@@ -38,7 +38,7 @@ const products = [
         name: "Bluetooth Speaker",
         category: "electronics",
         showOnHome: true,
-        price: 1299,
+        price: 1499,
         image: "images/speaker.jpg"
     },
     {
@@ -120,6 +120,22 @@ const products = [
         showOnHome: false,
         price: 899,
         image: "images/powerbank.jpg"
+    },
+    {
+        id: 16,
+        name: "smartphone",
+        category: "electronics",
+        showOnHome: true,
+        price: 15499,
+        image: "images/phone.jpg"
+    },
+    {
+        id: 17,
+        name: "smartphone",
+        category: "electronics",
+        showOnHome: false,
+        price: 49999,
+        image: "images/iphone.jpg"
     }
 ];
 
